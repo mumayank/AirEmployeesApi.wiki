@@ -1,0 +1,6 @@
+- [start.spring.io](https://start.spring.io)
+- `Web`, `MySQL`, `JPA`
+- Download
+- Extract
+- Import in IDE
+- Run `Application` class
